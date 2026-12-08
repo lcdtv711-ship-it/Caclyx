@@ -1,0 +1,6 @@
+{
+  "name": "CALCYX",
+  "description": "Calculate Beyond Limits — Emerald Obsidian Luxury scientific, graphing, and productivity calculator application.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

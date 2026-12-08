@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Outer Emerald Orbit Arc -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M24,62 C26,38 56,28 84,42 C72,62 42,76 24,62 Z"
+        android:strokeWidth="2.8"
+        android:strokeColor="#48D589"
+        android:strokeLineCap="round" />
+
+    <!-- Bold Luxury Gold 'C' Emblem -->
+    <path
+        android:fillColor="#DFC287"
+        android:pathData="M67.5,36.2 C62.5,31.9 55.2,30.2 48.2,31.8 C36.2,34.6 28.6,46.4 31.2,58.5 C33.8,70.6 45.6,78.4 57.8,75.8 C62.4,74.8 66.4,72.4 69.5,69.0 L62.8,62.4 C60.7,64.6 58.1,66.1 55.1,66.7 C47.9,68.2 40.9,63.5 39.4,56.3 C37.9,49.1 42.6,42.1 49.8,40.6 C53.8,39.7 57.9,40.8 61.0,43.4 Z" />
+
+    <!-- Inner Calculator Card Silhouette -->
+    <path
+        android:fillColor="#111D18"
+        android:pathData="M48,43 L68,43 C70.2,43 72,44.8 72,47 L72,65 C72,67.2 70.2,69 68,69 L48,69 C45.8,69 44,67.2 44,65 L44,47 C44,44.8 45.8,43 48,43 Z"
+        android:strokeWidth="1.8"
+        android:strokeColor="#DFC287" />
+
+    <!-- Calculator Screen Strip -->
+    <path
+        android:fillColor="#1D3D2E"
+        android:pathData="M48,47 L68,47 L68,52 L48,52 Z" />
+
+    <!-- Calculator Keys -->
+    <path
+        android:fillColor="#E8ECEA"
+        android:pathData="M48,55 h4 v4 h-4 z M55,55 h4 v4 h-4 z M48,61 h4 v4 h-4 z M55,61 h4 v4 h-4 z" />
+
+    <!-- Emerald Equals Accent Key -->
+    <path
+        android:fillColor="#48D589"
+        android:pathData="M62,55 h6 v10 h-6 z" />
+</vector>
